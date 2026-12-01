@@ -1,0 +1,47 @@
+### IntelliJ IDEA ###
+.idea/
+out/
+*.iws
+*.ipr
+!**/src/main/**/out/
+!**/src/test/**/out/
+.kotlin
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+nbactions.xml
+
+### VS Code ###
+.vscode/
+
+### Sistema operativo ###
+.DS_Store
+Thumbs.db
+
+### Compilados ###
+*.class
+
+### Base de datos H2 ###
+# Se sube solo la base de ejemplo (data/ordenrapida.mv.db).
+# Los archivos temporales que H2 crea mientras el programa corre no se suben.
+data/*.lock.db
+data/*.trace.db
+data/*.temp.db
+data/*.mv.db.tmp
